@@ -196,7 +196,7 @@ api/sensors.js        Vercel function: OpenAQ ground sensors (needs OPENAQ_API_K
 api/v1/               classroom sensor API: observations, classroom, health (needs Upstash for Redis and DEVICE_KEYS)
 api/_lib/core.js      shared checks for the sensor API
 tools/                new-user.js (pilot sign-in), build-pages.js (write demo.html), new-device.js (make a sensor key), simulate-sensor.js (test without hardware)
-assets/fonts/         Inter Tight and Bricolage Grotesque (SIL Open Font License)
+assets/fonts/         Inter Tight (SIL Open Font License)
 favicon.svg, apple-touch-icon.png, icon-512.png, site.webmanifest
 vercel.json           clean addresses and security headers for Vercel
 robots.txt, sitemap.xml, llms.txt, og-image.png   search, AI assistants and link previews
@@ -211,5 +211,5 @@ Never write pupils' names in notes. Restored backups are checked field by field 
 
 ## Licence
 
-Code © Dunia Endelevu. Icons: [Phosphor Icons](https://phosphoricons.com/) (MIT). Fonts: Inter Tight and Bricolage Grotesque, SIL Open Font License 1.1 (see `assets/fonts/`).
+Code © Dunia Endelevu. Icons: [Phosphor Icons](https://phosphoricons.com/) (MIT). Fonts: Inter Tight, SIL Open Font License 1.1 (see `assets/fonts/`).
 Data: Open-Meteo (CC BY 4.0), including Copernicus Atmosphere Monitoring Service air quality and Global Flood Awareness System river flow; OpenAQ sensor data under each provider's licence.
