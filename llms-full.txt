@@ -21,7 +21,7 @@ Website: https://alerts.duniaendelevu.org/  ·  Demo with example data: https://
 ## Alert levels
 
 - Unhealthy air: PM2.5 ≥ 35.5 µg/m³. School step: PE indoors; children with asthma stay inside. Data: Copernicus CAMS · ground sensors.
-- Heavy rain: ≥ 30 mm in a day. School step: Away from drains; a safe early release. Data: Open-Meteo · Kenya Met Department.
+- Heavy rain: ≥ 30 mm in a day. School step: Away from drains; a safe early release. Data: Open-Meteo · Kenya Meteorological Department.
 - Extreme heat: A high of 30 °C or more. School step: Water breaks, shade, and PE early in the day. Data: Open-Meteo forecast.
 - Rising river: Twice its usual flow. School step: Check routes home; plan the release. Data: Global Flood Awareness System.
 

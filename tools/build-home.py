@@ -260,7 +260,7 @@ __NAV__
 <main id="main">
 
   <section class="hero" aria-labelledby="top">
-    <a class="badge" href="#classroom"><b>New</b>Meet the classroom screen__ARROW__</a>
+    <a class="badge" href="/join"><b>Pilot</b>First Nairobi schools joining now__ARROW__</a>
     <h1 class="h1" id="top">Early warnings that reach children <span class="hl">at school</span></h1>
     <p class="lede">Dunia Alerts watches the air, heat, heavy rain and rivers around schools in Nairobi, Kenya, up to 48 hours ahead. When danger is coming, the head teacher gets one clear step, and parents hear it in English and Kiswahili.</p>
     <div class="btns">
@@ -364,7 +364,7 @@ __HAZARDS__
     <ol class="flow">
       <li class="flow__step"><span class="flow__n">01</span><span class="tile">__IC_measure__</span><h3>Measure</h3><p>Indoor and outdoor readings: PM2.5, CO₂, temperature and humidity, each with its time and a quality check.</p><span class="state state--next">Sensors next</span></li>
       <li class="flow__step"><span class="flow__n">02</span><span class="tile">__IC_interpret__</span><h3>Interpret</h3><p>Screens for learners and teachers: today’s conditions, trends and a question to talk about.</p><span class="state state--built">Classroom screen built</span></li>
-      <li class="flow__step"><span class="flow__n">03</span><span class="tile">__IC_act__</span><h3>Act</h3><p>A person approves each alert. The school’s response is timed and kept in a record that can’t be changed.</p><span class="state state--live">Live now</span></li>
+      <li class="flow__step"><span class="flow__n">03</span><span class="tile">__IC_act__</span><h3>Act</h3><p>A person approves each alert. The school’s response is timed and kept in a record that can’t be changed.</p><span class="state state--built">Built, ready for schools</span></li>
       <li class="flow__step"><span class="flow__n">04</span><span class="tile">__IC_prove__</span><h3>Prove</h3><p>Compare classrooms over two terms with an independent evaluator, then share class-level evidence with counties and funders.</p><span class="state">Planned</span></li>
     </ol>
 
@@ -426,7 +426,7 @@ __HAZARDS__
       <div><span class="tile">__IC_languages__</span><h3>Two languages</h3><p>Every parent message is in English and Kiswahili.</p></div>
       <div><span class="tile">__IC_privacy__</span><h3>No children’s names</h3><p>Only what the school did, how fast it replied and whether parents were told.</p></div>
       <div><span class="tile">__IC_phone__</span><h3>Free for schools</h3><p>Schools never pay. It works on any phone, with no app to install.</p></div>
-      <div class="status"><span class="dot">Status</span><div><h3>Built and live. Pilot starting in Nairobi.</h3><p>The dashboard runs on live data today, and the team is adding the first pilot schools. Results will be published openly.</p></div></div>
+      <div class="status"><span class="dot">Status</span><div><h3>Built and running. No pilot results yet.</h3><p>The dashboard runs on live data today, and the team is adding the first pilot schools in Nairobi. Results, including what did not work, will be published openly.</p></div></div>
     </div>
   </section>
 
@@ -600,7 +600,7 @@ def panel(i, p):
 
 HAZARDS = [
     ('air', 'var(--air)', 'Unhealthy air', 'PM2.5 ≥ 35.5 µg/m³', 'PE indoors; children with asthma stay inside.', 'Copernicus CAMS · ground sensors'),
-    ('rain', 'var(--rain)', 'Heavy rain', '≥ 30 mm in a day', 'Away from drains; a safe early release.', 'Open-Meteo · Kenya Met Department'),
+    ('rain', 'var(--rain)', 'Heavy rain', '≥ 30 mm in a day', 'Away from drains; a safe early release.', 'Open-Meteo · Kenya Meteorological Department'),
     ('heat', 'var(--heat)', 'Extreme heat', 'A high of 30 °C or more', 'Water breaks, shade, and PE early in the day.', 'Open-Meteo forecast'),
     ('river', 'var(--river)', 'Rising river', 'Twice its usual flow', 'Check routes home; plan the release.', 'Global Flood Awareness System'),
 ]
